@@ -1,20 +1,15 @@
 # Receiver-Sensitivity
 # Optical Receiver Sensitivity Analysis
-
+# 212223065001
+# Kishore N
 ## Objective
 Determine the sensitivity of a PIN photodiode-based optical receiver by calculating the minimum received power necessary to achieve a given Q factor. Compare simulation results with those obtained analytically.
-
 ---
-
 ## Theory
 If only thermal noise is considered, the sensitivity of a PIN photodiode-based receiver is:
-
-
-
 <img width="1126" height="718" alt="image" src="https://github.com/user-attachments/assets/22298a91-302d-41e4-b254-86c9b8ec704e" />
 
 ---
-
 ## Calculations
 Receiver specifications:
 
@@ -32,7 +27,6 @@ Receiver specifications:
 Using the formulas above, calculate the receiver sensitivity.
 
 ---
-
 ## Layout
 The simulation layout consists of:
 1. CW laser source  
@@ -53,21 +47,11 @@ Power meters are placed:
 ---
 
 ## Simulation
-Steps:
-1. Adjust output power to **0 dBm**.  
-2. Set attenuator to **20 dB**.  
-3. Run the simulation.  
-4. Adjust attenuator until **Q factor = 6.00 ± 0.05**.  
-
----
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 090337" src="https://github.com/user-attachments/assets/149d9f3d-d9ae-44ae-a5f0-eb3cba250332" />
 
 ## Report
-Your report should include:
-- Pre-lab calculations (attach handwritten work if applicable).  
-- Screenshots or displays of simulation results:  
-  - Power readings  
-  - BER analyzer output  
-  - Eye diagram  
-- Discussion of differences between analytical and simulation results.  
+<img width="792" height="1280" alt="image" src="https://github.com/user-attachments/assets/77d115f0-521e-4ed8-ac05-78b965846ac4" />
 
----
+## Result
+The analytical receiver sensitivity was calculated using the thermal noise formula based on the student ID parameters and compared directly with the OptiSystem simulation. The simulation verified this value by adjusting the optical attenuator until a target Q-factor of 6 (BER=10 −9 ) was achieved, demonstrating precise alignment between theoretical equations and simulated model performance.
+
