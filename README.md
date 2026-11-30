@@ -50,7 +50,7 @@ Power meters are placed:
 <img width="1920" height="1080" alt="Screenshot 2026-11-30 090337" src="https://github.com/user-attachments/assets/149d9f3d-d9ae-44ae-a5f0-eb3cba250332" />
 
 ## Report
-<img width="792" height="1280" alt="image" src="https://github.com/user-attachments/assets/77d115f0-521e-4ed8-ac05-78b965846ac4" />
+<img width="792" height="900" alt="image" src="https://github.com/user-attachments/assets/77d115f0-521e-4ed8-ac05-78b965846ac4" />
 
 ## Result
 The analytical receiver sensitivity was calculated using the thermal noise formula based on the student ID parameters and compared directly with the OptiSystem simulation. The simulation verified this value by adjusting the optical attenuator until a target Q-factor of 6 (BER=10 −9 ) was achieved, demonstrating precise alignment between theoretical equations and simulated model performance.
